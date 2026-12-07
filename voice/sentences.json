@@ -1,0 +1,133 @@
+{
+ "full_duration": 66.268625,
+ "sentence_sum_raw": 71.028044,
+ "scale": 0.9329923966370242,
+ "sentences": [
+  {
+   "sentence": "In nineteen forty-four, gold bars rained over Bombay.",
+   "start": 0.0,
+   "end": 3.084,
+   "duration": 3.084,
+   "words": 8
+  },
+  {
+   "sentence": "They had been blown out of a burning ship in the docks.",
+   "start": 3.084,
+   "end": 5.45,
+   "duration": 2.365,
+   "words": 12
+  },
+  {
+   "sentence": "On the fourteenth of April, the Fort Stikine sat in Victoria Dock, waiting to unload.",
+   "start": 5.45,
+   "end": 9.861,
+   "duration": 4.411,
+   "words": 15
+  },
+  {
+   "sentence": "She carried fourteen hundred tons of explosives, torpedoes, shells, and thirty-one crates of gold.",
+   "start": 9.861,
+   "end": 14.908,
+   "duration": 5.047,
+   "words": 14
+  },
+  {
+   "sentence": "At Karachi, thousands of cotton bales and barrels of oil had been loaded into the same ship.",
+   "start": 14.908,
+   "end": 19.098,
+   "duration": 4.19,
+   "words": 17
+  },
+  {
+   "sentence": "Her captain protested, because cotton can smoulder, and oil helps fire spread.",
+   "start": 19.098,
+   "end": 22.983,
+   "duration": 3.886,
+   "words": 12
+  },
+  {
+   "sentence": "For two days she waited in the crowded dock, with no red danger flag flying.",
+   "start": 22.983,
+   "end": 26.842,
+   "duration": 3.858,
+   "words": 15
+  },
+  {
+   "sentence": "That afternoon, smoke rose from the cotton below deck.",
+   "start": 26.842,
+   "end": 29.898,
+   "duration": 3.057,
+   "words": 9
+  },
+  {
+   "sentence": "Firefighters fought the flames for hours, but the fire reached the explosives.",
+   "start": 29.898,
+   "end": 33.397,
+   "duration": 3.499,
+   "words": 12
+  },
+  {
+   "sentence": "At four oh seven, she exploded, then exploded again half an hour later.",
+   "start": 33.397,
+   "end": 37.034,
+   "duration": 3.637,
+   "words": 13
+  },
+  {
+   "sentence": "Luckily, much of the gold was eventually recovered from the harbour.",
+   "start": 37.034,
+   "end": 39.98,
+   "duration": 2.946,
+   "words": 11
+  },
+  {
+   "sentence": "Unluckily, burning cotton, oil, and debris rained across the docks and nearby homes.",
+   "start": 39.98,
+   "end": 44.115,
+   "duration": 4.135,
+   "words": 13
+  },
+  {
+   "sentence": "It was like storing dry cotton beside a box of matches, then adding barrels of oil.",
+   "start": 44.115,
+   "end": 48.415,
+   "duration": 4.301,
+   "words": 16
+  },
+  {
+   "sentence": "One small smouldering bale only needed time to reach something far worse.",
+   "start": 48.415,
+   "end": 52.439,
+   "duration": 4.024,
+   "words": 12
+  },
+  {
+   "sentence": "More than eight hundred people died, thousands were injured, and thirteen ships were lost.",
+   "start": 52.439,
+   "end": 56.601,
+   "duration": 4.162,
+   "words": 14
+  },
+  {
+   "sentence": "Eighty thousand people were left homeless, and the fires took three days to control.",
+   "start": 56.601,
+   "end": 60.321,
+   "duration": 3.72,
+   "words": 14
+  },
+  {
+   "sentence": "For decades, dredgers kept finding gold bars in the mud.",
+   "start": 60.321,
+   "end": 63.433,
+   "duration": 3.112,
+   "words": 10
+  },
+  {
+   "sentence": "The gold came back, but the warning should never have been needed.",
+   "start": 63.433,
+   "end": 66.269,
+   "duration": 2.835,
+   "words": 12
+  }
+ ]
+}

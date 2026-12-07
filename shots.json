@@ -1,0 +1,12 @@
+{
+ "duration_s": 66.269,
+ "flash": [164, 168],
+ "fps": 30,
+ "note": "1 hook burning ship gold rain golden, 2 Bombay dock waiting, 3 explosives+gold cargo, 4 Karachi cotton/oil loading captain protest, 5 smoke below deck firefighters, 6 explosion golden, 7 aftermath debris rain rescue, 8 cotton-and-matches analogy golden, 9 memorial toll + inquiry, 10 callback wreck gold in mud golden",
+ "shots": [
+  {"id":1,"a":0,"b":164},{"id":2,"a":164,"b":296},{"id":3,"a":296,"b":447},
+  {"id":4,"a":447,"b":689},{"id":5,"a":689,"b":897},{"id":6,"a":897,"b":1111},
+  {"id":7,"a":1111,"b":1324},{"id":8,"a":1324,"b":1573},{"id":9,"a":1573,"b":1810},
+  {"id":10,"a":1810,"b":1988}
+ ]
+}
